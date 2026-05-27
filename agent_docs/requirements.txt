@@ -1,0 +1,6 @@
+gradio
+llama-index
+pinecone-client
+google-generativeai
+openai
+requests
